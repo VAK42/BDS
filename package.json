@@ -1,0 +1,18 @@
+{
+  "name": "abcsky",
+  "private": true,
+  "scripts": {
+    "build": "node abcsky/misc/js/images.mjs && node abcsky/misc/js/assets.mjs && tailwindcss -i ./abcsky/misc/css/input.css -o ./abcsky/misc/css/app.css --minify",
+    "dev": "npm run build && wp-playground-cli server --mount-dir-before-install ./abcsky /wordpress/wp-content/themes/abcsky --blueprint=./blueprint.json --php=8.5 --port=9400",
+    "zip": "npm run build && %SystemRoot%\\System32\\tar.exe -a -cf abcsky.zip --exclude=*.mjs abcsky"
+  },
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@tailwindcss/cli": "4.3.5",
+    "@wp-playground/cli": "3.1.72",
+    "esbuild": "0.28.2",
+    "lucide": "1.95.0",
+    "sharp": "0.35.6",
+    "tailwindcss": "4.3.5"
+  }
+}

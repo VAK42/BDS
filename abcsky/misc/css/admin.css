@@ -1,0 +1,54 @@
+.abcFields{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px 24px;padding:4px 0}
+.abcField>label{display:block;font-weight:600;margin-bottom:5px}
+.abcField input[type=text],.abcField input[type=url],.abcField select,.abcField textarea{width:100%;max-width:none}
+.abcField textarea{min-height:64px}
+.abcWide{grid-column:1/-1}
+.abcField .description{margin-top:4px;font-size:12px}
+.abcCheck{display:flex!important;align-items:center;gap:6px;font-weight:600;margin-top:22px}
+.abcImg{display:flex;align-items:center;gap:6px}
+.abcImg input{flex:1;min-width:0}
+.abcThumb img{width:56px;height:40px;object-fit:cover;border-radius:4px;border:1px solid #dcdcde;display:block}
+.abcThumb.bad img{display:none}
+.abcThumb.bad::after{content:"Không Tìm Thấy Ảnh";color:#b32d2e;font-size:11px;white-space:nowrap}
+.abcScroll{overflow-x:auto}
+.abcTable th:not([style]):not(:first-child):not(:last-child){min-width:220px}
+.abcTable{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dcdcde;margin-bottom:8px}
+.abcTable th{text-align:left;font-weight:600;background:#f6f7f7;padding:6px 8px;border-bottom:1px solid #dcdcde;font-size:12px}
+.abcTable td{padding:5px 6px;border-bottom:1px solid #f0f0f1;vertical-align:top}
+.abcTable td input[type=text],.abcTable td textarea,.abcTable td select{width:100%;min-width:0;margin:0}
+.abcTable td textarea{min-height:34px;resize:vertical}
+.abcTable .abcHandle{width:18px;cursor:move;color:#a7aaad;padding-top:10px;letter-spacing:-2px;user-select:none}
+.abcTable .abcRemove{width:22px}
+.abcDel{color:#b32d2e!important;font-size:20px;line-height:1;text-decoration:none!important;padding-top:4px}
+.abcImgSm .abcThumb img{width:40px;height:30px}
+.abcTable tr.ui-sortable-helper{background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.abcCount{margin-left:10px;color:#646970;font-size:12px}
+.abcSettings .postbox{margin-top:16px}
+.abcLead th{width:160px}
+.abcSt{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#f0f0f1}
+.abcStNew{background:#fcebec;color:#b32d2e;font-weight:600}
+.abcStCalled{background:#fff4d6;color:#8a6100}
+.abcStDeal{background:#e3f5e5;color:#1e7a2d}
+.column-abcThumb{width:72px}
+.column-menu_order{width:70px}
+.abcDashGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:8px}
+.abcDashCard{border:1px solid #e5e7eb;border-radius:10px;padding:14px;background:#fff}
+.abcDashCount{font-size:28px;font-weight:600;color:#D32625;line-height:1.1}
+.abcDashLabel{font-size:13px;font-weight:600;color:#111827;margin:6px 0 10px}
+.abcDashActions{display:flex;gap:6px;flex-wrap:wrap}
+.abcDashHint{margin:12px 0 0;color:#646970;font-size:12px;line-height:1.5}
+.abcUuidBox{display:flex;flex-direction:column;gap:4px}
+.abcUuidBox label{font-weight:600;font-size:12px;margin-top:4px}
+.abcUuidBox input[readonly]{width:100%;font-family:monospace;font-size:11px;background:#f6f7f7}
+.abcUuidBox a{font-size:11px;word-break:break-all;color:#D32625}
+#abcAdminOverview .inside{padding:14px}
+.abcColThumb{width:64px;height:44px;object-fit:cover;border-radius:4px}
+.abcRepLabel{display:block;margin-bottom:5px}
+.abcField input[type=number]{width:100%}
+.abcPanel>summary{padding:12px 14px;font-size:15px;font-weight:600;cursor:pointer}
+.abcPanel[open]>summary{border-bottom:1px solid #dcdcde}
+.abcPanel .inside{margin-top:12px}
+.abcTrans{border:1px solid #dcdcde;border-radius:6px;margin-top:10px;padding:0 12px}
+.abcTrans>summary{padding:10px 0;font-weight:600;cursor:pointer}
+.abcTrans .abcField{margin-bottom:12px}
+.abcField textarea.code{font-family:monospace;font-size:12px}

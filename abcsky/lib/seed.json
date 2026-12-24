@@ -1,0 +1,1851 @@
+{
+  "projects": [
+    {
+      "title": "Gamuda Central Park",
+      "camelSlug": "gamudaCentralPark",
+      "meta": {
+        "sub": "Yên Sở",
+        "loc": "Yên Sở - Hà Nội",
+        "tag": "Nhận Booking",
+        "desc": "Central Park của Gamuda Land cạnh công viên Yên Sở: 3 tòa tháp 40 tầng, mở đầu với tháp Brighton 980 căn hộ",
+        "img": "projects/gamuda",
+        "modalImg": "projects/gamudaPool",
+        "focus": "1",
+        "role": "advisory",
+        "group": "selling",
+        "heroImg": "banners/gamudaCp",
+        "heroPos": "88% 50%",
+        "note": "Giá rumor thị trường tháng 11/2026: khoảng 100 - 130 triệu/m², chưa phải bảng giá chính thức của Gamuda Land; giá “từ” = 100 triệu/m² × diện tích thông thủy nhỏ nhất của từng loại căn. Cơ cấu căn & diện tích tháp Brighton theo tài liệu kick-off ngày 23/11/2026",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "Gamuda Land"
+          ],
+          [
+            "Vị Trí",
+            "Lô HH2, Yên Sở Park, Km1.5 Pháp Vân, Phường Yên Sở, Hà Nội"
+          ],
+          [
+            "Quy Mô",
+            "3,6 ha · Mật Độ Xây Dựng 23% · 3 Tòa Tháp Arden, Brighton, Claremont"
+          ],
+          [
+            "Số Tầng",
+            "40 Tầng Nổi · 1 Tầng Hầm"
+          ],
+          [
+            "Sản Phẩm",
+            "Studio, 1PN, 2PN, 3PN, 4PN, Duplex"
+          ],
+          [
+            "Đợt Đầu",
+            "Tháp Brighton - 980 Căn · 29 Căn/Sàn · 12 Thang Máy"
+          ],
+          [
+            "Pháp Lý",
+            "Sở Hữu Lâu Dài"
+          ],
+          [
+            "Tiến Độ",
+            "Ký HĐMB Dự Kiến 01/2027 · Bàn Giao Dự Kiến Quý IV/2029"
+          ],
+          [
+            "Tiện Ích",
+            "Bể Bơi Olympic, Sân Tennis, Pickleball, Sunken Lounge, Rạp Chiếu Phim Ngoài Trời"
+          ]
+        ],
+        "intro": [
+          [
+            "Central Park là dự án căn hộ cao cấp của Gamuda Land - nhà phát triển đô thị đến từ Malaysia, chủ đầu tư Gamuda City, Celadon City & Elysian - tại Lô HH2 cạnh công viên Yên Sở, phường Yên Sở, Hà Nội"
+          ],
+          [
+            "Dự án rộng 3,6 ha, mật độ xây dựng 23%, gồm 3 tòa tháp 40 tầng nổi & 1 tầng hầm lấy cảm hứng từ ba yếu tố cây - ánh sáng - nước: Arden, Brighton & Claremont. Sản phẩm gồm studio, 1PN, 2PN, 3PN, 4PN & duplex, sở hữu lâu dài, thiết kế theo tiêu chuẩn công trình xanh quốc tế EDGE"
+          ],
+          [
+            "Tháp Brighton ra mắt đầu tiên với 980 căn hộ (29 căn/sàn, 12 thang máy): tầng 1 khối đế thương mại, tầng 2 - 5 nhà để xe nổi, tầng 6 tiện ích, căn hộ từ tầng 7 đến tầng 40. Dự kiến ký HĐMB từ tháng 01/2027 & bàn giao quý IV/2029"
+          ]
+        ],
+        "highlights": [
+          [
+            "Cạnh Công Viên Yên Sở",
+            "Tầm nhìn mặt hồ & mảng xanh lớn của phía Nam Hà Nội"
+          ],
+          [
+            "Tiêu Chuẩn Xanh EDGE",
+            "Thiết kế theo tiêu chuẩn công trình xanh quốc tế EDGE"
+          ],
+          [
+            "Khoảng 50 Tiện Ích",
+            "Bể bơi Olympic, sân tennis, pickleball, sunken lounge, rạp chiếu phim ngoài trời"
+          ],
+          [
+            "5 Phương Án Thanh Toán",
+            "Từ 10% khi ký HĐMB, có phương án ngân hàng giải ngân tới 70%"
+          ]
+        ],
+        "polDoc": "Chính Sách Bán Hàng Dự Kiến - Kick-Off 23/11/2026",
+        "polDate": "Theo Tài Liệu Kick-Off Central Park Ngày 23/11/2026 - Các Nội Dung Đều Ở Mức Dự Kiến",
+        "polScope": "Căn Hộ Tháp Brighton - 980 Căn",
+        "polHandover": "Dự Kiến Quý IV/2029",
+        "polOffers": [
+          [
+            "Chiết Khấu 1%",
+            "Ưu đãi đặt chỗ sớm"
+          ],
+          [
+            "Miễn Phí Quản Lý 2 Năm",
+            "Miễn phí phí quản lý vận hành 2 năm - ưu đãi đặt chỗ sớm"
+          ],
+          [
+            "Booking 50 Triệu Đồng",
+            "Số tiền đặt chỗ cho mỗi căn hộ"
+          ],
+          [
+            "Bàn Giao Hoàn Thiện",
+            "Sàn gỗ phòng khách & phòng ngủ, bếp Bosch/Teka, thiết bị vệ sinh Grohe/Toto, điều hòa inverter Daikin/Panasonic, khóa thông minh (dự kiến)"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Chuẩn",
+            "Theo Tiến Độ",
+            "10% khi ký HĐMB · 5 đợt 2% rồi 6 đợt 5%, mỗi đợt cách 3 tháng · 45% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Thảnh Thơi",
+            "Vốn Ban Đầu Thấp",
+            "10% khi ký HĐMB · 3%, 3%, 5%, 5% mỗi 6 tháng · 12%, 12% mỗi 3 tháng · 45% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Nhanh",
+            "50% Trong 2 Tháng",
+            "30% khi ký HĐMB · 20% sau 2 tháng · 45% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Hỗ Trợ Lãi Suất",
+            "Ngân Hàng Giải Ngân Tới 70%",
+            "10% khi ký HĐMB · ngân hàng giải ngân 40% theo các đợt · khi bàn giao ngân hàng giải ngân 30%, khách thanh toán 15% · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Đặc Biệt",
+            "Cho Người Mua Nhà Lần Đầu",
+            "10% khi ký HĐMB · 35 đợt 1% mỗi tháng · 50% khi bàn giao · 5% khi nhận sổ"
+          ]
+        ],
+        "polNotes": [
+          [
+            "Mức chiết khấu riêng của từng phương án & lãi suất hỗ trợ theo chính sách bán hàng chính thức khi Gamuda Land công bố"
+          ],
+          [
+            "Tiêu chuẩn bàn giao tháp Brighton là dự kiến, có thể điều chỉnh sang lựa chọn tương đương về chất lượng; chi tiết quy định trong HĐMB"
+          ]
+        ],
+        "layUnits": [
+          [
+            "layouts/gamudaCentralPark/studio",
+            "Căn Hộ Studio",
+            "35,8 - 39,3"
+          ],
+          [
+            "layouts/gamudaCentralPark/plan1Pn",
+            "Căn Hộ 1 Phòng Ngủ",
+            "41,9 - 45,2"
+          ],
+          [
+            "layouts/gamudaCentralPark/plan2PnA",
+            "Căn 2 Phòng Ngủ Loại A",
+            "60,9 - 65,0"
+          ],
+          [
+            "layouts/gamudaCentralPark/plan2PnB",
+            "Căn 2 Phòng Ngủ Loại B",
+            "71,6 - 73,6"
+          ],
+          [
+            "layouts/gamudaCentralPark/plan3PnA",
+            "Căn 3 Phòng Ngủ Loại A",
+            "96,8 - 99,2"
+          ],
+          [
+            "layouts/gamudaCentralPark/plan3PnB",
+            "Căn 3 Phòng Ngủ Loại B",
+            "87,7 - 90,8"
+          ]
+        ],
+        "layFloors": [
+          [
+            "layouts/gamudaCentralPark/tang8To12",
+            "Mặt Bằng Tầng 8 - 12"
+          ],
+          [
+            "layouts/gamudaCentralPark/tang15To40",
+            "Mặt Bằng Tầng 15 - 31 & 35 - 40"
+          ]
+        ],
+        "layNote": "Mặt bằng tháp Brighton theo tài liệu của Gamuda Land; diện tích là diện tích thông thủy. Hình ảnh mang tính minh họa, thông tin chính thức theo hợp đồng mua bán",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Maison Privée",
+      "camelSlug": "maisonPrivee",
+      "meta": {
+        "loc": "Ciputra, Phú Thượng - Hà Nội",
+        "tag": "Nhận Booking",
+        "desc": "Dự án biểu tượng mới của CapitaLand tại Ciputra: 2 tòa tháp M & P nối bằng cầu ánh sao, 490 căn hộ bàn giao hoàn thiện",
+        "img": "projects/maisonMp",
+        "modalImg": "projects/maisonDropoff",
+        "link": "https://maisonprivee.vn/",
+        "linkText": "Xem View 360 & Website CĐT",
+        "focus": "1",
+        "key": "1",
+        "role": "advisory",
+        "group": "key",
+        "heroImg": "banners/maisonHero",
+        "heroPos": "75% 50%",
+        "note": "Chủ đầu tư chưa công bố giá bán. Cơ cấu căn & diện tích sử dụng theo factsheet & tài liệu bán hàng của CapitaLand: 183 căn 2PN+, 222 căn 3PN+, 68 căn 4PN+, 14 duplex & 3 penthouse. Đăng ký để nhận giá & chính sách sớm nhất",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "Công Ty Phú Gia Hồ Tây - Thành Viên CapitaLand Development (Liên Doanh Mitsubishi Estate & Nomura Real Estate Development)"
+          ],
+          [
+            "Vị Trí",
+            "Khu Đô Thị Ciputra, Phường Phú Thượng, Hà Nội"
+          ],
+          [
+            "Quy Mô",
+            "0,8 ha · Mật Độ Xây Dựng 35% · 2 Tòa Tháp M & P · 490 Căn Hộ"
+          ],
+          [
+            "Sản Phẩm",
+            "2PN+, 3PN+, 4PN+, Duplex, Penthouse - Bàn Giao Hoàn Thiện"
+          ],
+          [
+            "Pháp Lý",
+            "Sở Hữu Lâu Dài (Người Việt Nam) · 50 Năm (Người Nước Ngoài)"
+          ],
+          [
+            "Tiến Độ",
+            "Khởi Công Q3/2026 · Bàn Giao Dự Kiến Q4/2029"
+          ],
+          [
+            "Tiện Ích",
+            "68 Tiện Ích Đa Tầng: Bể Bơi Ngọc Trai Vô Cực, Wellness Suite, Whisky Club, Golf 3D, Garage Siêu Xe"
+          ],
+          [
+            "Thiết Kế",
+            "Kiến Trúc P&T · Nội Thất Steve Leung Design, PTANG Studio · Cảnh Quan Redlandscape"
+          ]
+        ],
+        "intro": [
+          [
+            "Maison Privée là dự án căn hộ hạng sang - dự án biểu tượng mới của CapitaLand tại Việt Nam, do Công ty Phú Gia Hồ Tây (thành viên CapitaLand Development) phát triển, liên doanh cùng Mitsubishi Estate & Nomura Real Estate Development, trong khu đô thị Ciputra, phường Phú Thượng, Hà Nội"
+          ],
+          [
+            "Trên khu đất 0,8 ha, mật độ xây dựng 35%, hai tòa tháp nối với nhau bằng cầu ánh sao trên cao: tòa M (Maison Privée) 308 căn & tòa P (Maison Privée Reserve) 182 căn. Tổng 490 căn hộ bàn giao hoàn thiện, từ 2PN+ (~98 m²) đến duplex (~288 m²) & penthouse (~273 - 398 m²); sở hữu lâu dài với người Việt Nam, 50 năm với người nước ngoài"
+          ],
+          [
+            "Dự án hướng tới chứng chỉ WELL đầu tiên cho dự án nhà ở tại Việt Nam, với 68 tiện ích đa tầng, tỷ lệ đỗ xe 1:1 & garage siêu xe riêng. Khởi công quý III/2026, bàn giao dự kiến quý IV/2029"
+          ]
+        ],
+        "highlights": [
+          [
+            "Dự Án Biểu Tượng Của CapitaLand",
+            "Liên doanh cùng Mitsubishi Estate & Nomura Real Estate Development"
+          ],
+          [
+            "Sảnh Thang Máy Riêng",
+            "100% căn hộ tòa P có sảnh thang máy riêng & hệ thống cấp khí tươi"
+          ],
+          [
+            "68 Tiện Ích Đa Tầng",
+            "Bể bơi ngọc trai vô cực tầng 35, Wellness Suite, Whisky Club, golf 3D, garage siêu xe"
+          ],
+          [
+            "Hướng Tới Chứng Chỉ WELL",
+            "Đầu tiên cho dự án nhà ở tại Việt Nam · tỷ lệ đỗ xe 1:1"
+          ]
+        ],
+        "polDoc": "Phương Án Thanh Toán Dự Kiến - Tài Liệu Bán Hàng CapitaLand",
+        "polDate": "Theo Tài Liệu Bán Hàng Của Chủ Đầu Tư - Các Phương Án Đều Ở Mức Dự Kiến",
+        "polScope": "Căn Hộ Tòa M & Tòa P - Bàn Giao Hoàn Thiện",
+        "polHandover": "Dự Kiến Quý IV/2029",
+        "polOffers": [
+          [
+            "Ký Quỹ 200 Triệu Đồng",
+            "Khoản ký quỹ có hoàn lại để giữ chỗ trước khi ký thỏa thuận ký quỹ"
+          ],
+          [
+            "Hỗ Trợ Lãi Suất",
+            "Chủ đầu tư hỗ trợ lãi suất khoản vay 30% tới khi bàn giao hoặc tối đa 2 năm, ân hạn nợ gốc"
+          ],
+          [
+            "Bàn Giao Hoàn Thiện",
+            "Bếp Franke, thiết bị vệ sinh Geberit/Kaldewei/Axor (tòa M), Villeroy & Boch/Gessi & V-ZUG (tòa P), khóa Yale, điều hòa âm trần Daikin/Panasonic"
+          ],
+          [
+            "Sở Hữu Lâu Dài",
+            "Sổ hồng lâu dài cho người Việt Nam, 50 năm cho người nước ngoài"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Tiến Độ",
+            "Theo Tiến Độ",
+            "Ký quỹ 200 triệu · 5% khi ký thỏa thuận ký quỹ (Q4/2026) · 5% khi ký HĐMB (dự kiến Q2/2027) · 5% Q4/2027 · 5% mỗi quý từ Q1/2028 đến Q3/2029 · 45% khi bàn giao (Q4/2029) · 5% khi nhận sổ hồng"
+          ],
+          [
+            "Thanh Toán Đặc Quyền",
+            "Chỉ 35% Trước Bàn Giao",
+            "Ký quỹ 200 triệu · 7 đợt 5% từ Q4/2026 đến Q3/2029 · 60% khi bàn giao · 5% khi nhận sổ hồng"
+          ],
+          [
+            "Hỗ Trợ Lãi Suất",
+            "Ngân Hàng Giải Ngân 30%",
+            "Ký quỹ 200 triệu · 5% Q4/2026 · 5% khi ký HĐMB · 5% Q4/2027 · ngân hàng giải ngân 3 đợt 10% trong Q1 - Q3/2028 · 5% Q3/2029 · 45% khi bàn giao · 5% khi nhận sổ hồng"
+          ]
+        ],
+        "polNotes": [
+          [
+            "Giá bán, chiết khấu & điều kiện vay theo bảng giá, chính sách chính thức khi chủ đầu tư công bố"
+          ],
+          [
+            "Hỗ trợ lãi suất áp dụng tới thời điểm bàn giao hoặc tối đa 2 năm, tùy thời điểm nào đến trước"
+          ]
+        ],
+        "gallery": [
+          [
+            "projects/maisonPrivee/congChao",
+            "Cổng Chào Maison Privée"
+          ],
+          [
+            "projects/maisonPrivee/sanhDon",
+            "Sảnh Đón Trả"
+          ],
+          [
+            "projects/maisonPrivee/hoBoi",
+            "Bể Bơi Ngọc Trai Vô Cực"
+          ],
+          [
+            "projects/maisonPrivee/toaThap",
+            "Phối Cảnh Tòa Tháp"
+          ],
+          [
+            "projects/maisonPrivee/nm3LamViec",
+            "Nhà Mẫu 3PN+ · Góc Làm Việc"
+          ],
+          [
+            "projects/maisonPrivee/nm3Bep",
+            "Nhà Mẫu 3PN+ · Bếp"
+          ],
+          [
+            "projects/maisonPrivee/nm4PhongAn",
+            "Nhà Mẫu 4PN+ · Phòng Ăn"
+          ],
+          [
+            "projects/maisonPrivee/nm4Sanh",
+            "Nhà Mẫu 4PN+ · Sảnh Thang Máy Riêng"
+          ],
+          [
+            "projects/maisonPrivee/vpbh",
+            "Văn Phòng Bán Hàng · Khu Sa Bàn"
+          ]
+        ],
+        "layUnits": [
+          [
+            "layouts/maisonPrivee/plan2PnM",
+            "2PN+ · Tòa M",
+            "~98"
+          ],
+          [
+            "layouts/maisonPrivee/plan3PnM",
+            "3PN+ · Tòa M",
+            "~123"
+          ],
+          [
+            "layouts/maisonPrivee/plan3PnPlM",
+            "3PN+ Private Lift · Tòa M",
+            "~132"
+          ],
+          [
+            "layouts/maisonPrivee/plan3PnPlP",
+            "3PN+ Private Lift · Tòa P",
+            "~158"
+          ],
+          [
+            "layouts/maisonPrivee/plan4PnPlP",
+            "4PN+ Private Lift · Tòa P",
+            "~197"
+          ],
+          [
+            "layouts/maisonPrivee/duplexP",
+            "Duplex · Tòa P",
+            "~288"
+          ]
+        ],
+        "layFloors": [
+          [
+            "layouts/maisonPrivee/tangM",
+            "Tòa M · Tầng 04 - 12, 14 - 19, 21 - 34"
+          ],
+          [
+            "layouts/maisonPrivee/tangP",
+            "Tòa P · Tầng 03 - 19"
+          ]
+        ],
+        "layNote": "Mặt bằng theo tài liệu của chủ đầu tư; diện tích là diện tích sử dụng (thông thủy). Hình ảnh mang tính minh họa, thông tin chính thức theo hợp đồng mua bán",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Noble Crystal Tây Hồ",
+      "camelSlug": "nobleCrystalTayHo",
+      "meta": {
+        "loc": "Ciputra, Phú Thượng - Hà Nội",
+        "tag": "Đang Mở Bán",
+        "desc": "Căn hộ hàng hiệu vận hành theo chuẩn WorldHotels, view sông Hồng, Hồ Tây & cầu Nhật Tân",
+        "img": "projects/crystalTayHo",
+        "focus": "1",
+        "key": "1",
+        "role": "official",
+        "group": "key",
+        "heroImg": "banners/crystalTayHo",
+        "heroPos": "42% 50%",
+        "note": "Giá theo bảng hàng chung tòa S4, S5 (bảng hàng ghi ngày 16/06/2026, ABC SKY đối chiếu 18/11/2026): 38 căn duplex tầng 16 - 31 đang mở bán. Giá đã gồm VAT, chưa gồm phí bảo trì; diện tích thông thủy",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "Công Ty CP BĐS Wonderland (Sunshine Group)"
+          ],
+          [
+            "Vị Trí",
+            "Lô CT-02A, Khu Đô Thị Ciputra, Phú Thượng, Hà Nội"
+          ],
+          [
+            "Quy Mô",
+            "~5 ha · 5 Tòa Tháp 40 Tầng · 60 Dinh Thự Mặt Đất"
+          ],
+          [
+            "Sản Phẩm",
+            "Căn Hộ Hàng Hiệu, Sky Villa, Biệt Thự Đơn Lập/Song Lập"
+          ],
+          [
+            "Vận Hành",
+            "WorldHotels Residences"
+          ]
+        ],
+        "intro": [
+          [
+            "Noble Crystal Tay Ho WorldHotels Residences là quần thể căn hộ hàng hiệu của Sunshine Group (Công ty CP BĐS Wonderland) tại lô CT-02A, khu đô thị Ciputra, phường Phú Thượng - nơi hiếm hoi sở hữu cùng lúc tầm nhìn sông Hồng, Hồ Tây & cầu Nhật Tân"
+          ],
+          [
+            "Dự án gồm 5 tòa tháp 40 tầng cùng 60 dinh thự mặt đất, được quản lý vận hành theo tiêu chuẩn WorldHotels (BWH Group). Quỹ căn đang mở bán tập trung ở dòng duplex 3 - 4 phòng ngủ tòa S4, S5, tầng 16 - 31, diện tích thông thủy từ khoảng 132 m² đến 344 m²"
+          ],
+          [
+            "Với chính sách tháng 10/2026, khách hàng được nhận gói nội thất tới 2 tỷ đồng, chiết khấu tới 6% & hỗ trợ lãi suất 0% trong 24 tháng - thời điểm phù hợp để sở hữu căn hộ hàng hiệu tại Tây Hồ trước khi bàn giao dự kiến quý II/2027"
+          ]
+        ],
+        "highlights": [
+          [
+            "Hàng Hiệu WorldHotels",
+            "Vận hành theo chuẩn khách sạn quốc tế, miễn phí quản lý vận hành 36 tháng"
+          ],
+          [
+            "Tầm View Ba Mặt Nước",
+            "Sông Hồng, Hồ Tây & cầu Nhật Tân ngay từ ban công"
+          ],
+          [
+            "Duplex Thông Tầng",
+            "Căn duplex 3 - 4 phòng ngủ, trần cao, không gian sống như biệt thự trên không"
+          ],
+          [
+            "Hạ Tầng Ciputra",
+            "Khu đô thị hoàn thiện, trường quốc tế, trung tâm thương mại liền kề"
+          ]
+        ],
+        "polDoc": "CSBH Số 1220/TB/CSBH/NOBLEX",
+        "polDate": "Áp Dụng Từ 14/10/2026 Đến Khi Có Thông Báo Mới",
+        "polScope": "Sản Phẩm Tòa S3, S4, S5 - Bàn Giao Cơ Bản Tiêu Chuẩn Cao Cấp",
+        "polHandover": "Dự Kiến Quý II/2027",
+        "polOffers": [
+          [
+            "Cộng Đồng Cư Dân Tinh Hoa",
+            "Chiết khấu 1% giá trị bất động sản"
+          ],
+          [
+            "Đặc Quyền Thịnh Vượng",
+            "Chiết khấu 5% giá trị bất động sản"
+          ],
+          [
+            "Gói Nội Thất Cao Cấp",
+            "Trừ thẳng vào giá: 500 triệu (căn dưới 20 tỷ) · 1 tỷ (20 - 30 tỷ) · 1,5 tỷ (30 - 40 tỷ) · 2 tỷ (từ 40 tỷ)"
+          ],
+          [
+            "NobleX Home+",
+            "Khách vay ngân hàng nhận quà tặng = 8% × 10% giá trị BĐS, khấu trừ khi ký HĐMB"
+          ],
+          [
+            "Dịch Vụ Quản Lý 36 Tháng",
+            "Miễn phí quản lý vận hành chuẩn WorldHotels từ ngày bàn giao"
+          ],
+          [
+            "Bốc Thăm Xe Porsche (Đợt 2)",
+            "Dành cho 20 khách hàng đầu tiên ký HĐMB/HĐCN theo CSBH 08/2026 - áp dụng đến khi đủ số lượng"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Chuẩn",
+            "Chiết Khấu Thanh Toán Sớm 11%/năm",
+            "Đặt cọc 500 triệu · ký HĐMB thanh toán 20% · các đợt 10% · 30% + KPBT khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Sớm",
+            "Chiết Khấu 5,5%",
+            "10% khi ký HĐMB · 85% trong 30 ngày · 5% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Vay Ngân Hàng",
+            "Lãi Suất 0% Trong 24 Tháng",
+            "Vay tối đa 70% giá trị BĐS · ân hạn nợ gốc · sau đó lãi suất tối đa 8%/năm thêm 24 tháng (CĐT hỗ trợ phần chênh lệch)"
+          ]
+        ],
+        "polNotes": [
+          [
+            "5% giá trị BĐS cuối cùng được ký hợp đồng vay, hưởng lãi 9%/năm đến khi nhận sổ"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Alluvia City",
+      "camelSlug": "alluviaCity",
+      "meta": {
+        "sub": "Căn Hộ Khoáng Nóng",
+        "loc": "Văn Giang - Hưng Yên",
+        "tag": "Đang Mở Bán",
+        "desc": "Alluvia City – căn hộ khoáng nóng tại Văn Giang - Hưng Yên",
+        "img": "projects/alluvia",
+        "key": "1",
+        "role": "official",
+        "group": "key",
+        "note": "Giá tham khảo theo tin đăng ngày 13/03/2026 - có thể đã thay đổi. Liên hệ để nhận bảng giá mới nhất",
+        "gallery": [
+          [
+            "projects/alluviaCity/gal13c3a9c",
+            "Alluvia City - Hình Ảnh 1"
+          ],
+          [
+            "projects/alluviaCity/gal27bc458",
+            "Alluvia City - Hình Ảnh 2"
+          ],
+          [
+            "projects/alluviaCity/gal36dfc7c",
+            "Alluvia City - Hình Ảnh 3"
+          ],
+          [
+            "projects/alluviaCity/gal4a24bce",
+            "Alluvia City - Hình Ảnh 4"
+          ],
+          [
+            "projects/alluviaCity/gal5e920f1",
+            "Alluvia City - Hình Ảnh 5"
+          ],
+          [
+            "projects/alluviaCity/gal66d30d9",
+            "Alluvia City - Hình Ảnh 6"
+          ],
+          [
+            "projects/alluviaCity/gal77d25b9",
+            "Alluvia City - Hình Ảnh 7"
+          ],
+          [
+            "projects/alluviaCity/gal8c14992",
+            "Alluvia City - Hình Ảnh 8"
+          ],
+          [
+            "projects/alluviaCity/gal9f03ace",
+            "Alluvia City - Hình Ảnh 9"
+          ],
+          [
+            "projects/alluviaCity/gal1030ea29",
+            "Alluvia City - Hình Ảnh 10"
+          ],
+          [
+            "projects/alluviaCity/gal11b327ce",
+            "Alluvia City - Hình Ảnh 11"
+          ],
+          [
+            "projects/alluviaCity/gal125fda53",
+            "Alluvia City - Hình Ảnh 12"
+          ],
+          [
+            "projects/alluviaCity/gal135a251a",
+            "Alluvia City - Hình Ảnh 13"
+          ],
+          [
+            "projects/alluviaCity/gal14506101",
+            "Alluvia City - Hình Ảnh 14"
+          ],
+          [
+            "projects/alluviaCity/gal156fb689",
+            "Alluvia City - Hình Ảnh 15"
+          ],
+          [
+            "projects/alluviaCity/gal16bc4523",
+            "Alluvia City - Hình Ảnh 16"
+          ]
+        ],
+        "city": "Hưng Yên"
+      }
+    },
+    {
+      "title": "The Legatus",
+      "camelSlug": "theLegatus",
+      "meta": {
+        "sub": "22 Liễu Giai",
+        "loc": "Liễu Giai, Ba Đình - Hà Nội",
+        "tag": "Mới",
+        "desc": "Tòa căn hộ cao cấp & căn hộ khách sạn tại 22 Liễu Giai - tâm điểm ngoại giao Ba Đình, quản lý vận hành bởi Savills",
+        "img": "projects/legatus",
+        "modalImg": "projects/legatusLobby",
+        "role": "advisory",
+        "group": "selling",
+        "note": "Giá tham khảo theo khảo sát thị trường tầng 3 - 8 & 16 - 20: đơn giá từ 164 - 233 triệu/m² thông thủy (thanh toán tiến độ, đã gồm VAT); giá “từ” = đơn giá thấp nhất × diện tích căn. Đây chưa phải bảng giá chính thức của chủ đầu tư. Duplex/penthouse: liên hệ để nhận giá",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "Công Ty TNHH Đầu Tư & KD BĐS Việt - Úc (Thành Viên NHS Group)"
+          ],
+          [
+            "Quy Mô",
+            "Khu Đất 1.328,77 m² · 25 Tầng Nổi · 3 Tầng Hầm"
+          ],
+          [
+            "Sản Phẩm",
+            "112 Căn: 70 Căn Hộ Để Ở & 42 Căn Hộ Khách Sạn"
+          ],
+          [
+            "Loại Căn",
+            "1PN+, 2PN, 2PN+, 3PN, Duplex/Penthouse (60,5 - 482 m²)"
+          ],
+          [
+            "Tiến Độ",
+            "Hoàn Thành Móng 12/2026 · Cất Nóc 09/2027 · Bàn Giao Dự Kiến Quý II/2028"
+          ],
+          [
+            "Đơn Vị",
+            "Kiến Trúc StudioMilou · TVTK Conland · Thi Công Lidenco · Vận Hành Savills"
+          ]
+        ],
+        "intro": [
+          [
+            "The Legatus là tòa căn hộ cao cấp tại 22 Liễu Giai, trung tâm Ba Đình - khu vực tập trung nhiều đại sứ quán, Lotte Center Hanoi, Capital Place & Vincom Center Metropolis, được chủ đầu tư định vị là “tâm điểm ngoại giao”"
+          ],
+          [
+            "Dự án do công ty TNHH Đầu Tư & KD BĐS Việt - Úc (thành viên NHS Group) phát triển trên khu đất 1.328,77 m², gồm 25 tầng nổi & 3 tầng hầm với 112 sản phẩm: 70 căn hộ để ở & 42 căn hộ khách sạn. Kiến trúc bởi StudioMilou, tư vấn thiết kế Conland, thi công Lidenco & quản lý vận hành bởi Savills"
+          ],
+          [
+            "Cơ cấu căn đa dạng từ 1PN+ (60,5 m²) đến duplex/penthouse (482 m²). Theo kế hoạch, dự án hoàn thành móng tháng 12/2026, cất nóc tháng 9/2027 & bàn giao dự kiến quý II/2028"
+          ]
+        ],
+        "highlights": [
+          [
+            "Tâm Điểm Ngoại Giao",
+            "Giữa vùng lõi Ba Đình, quanh nhiều đại sứ quán & tổ hợp văn phòng quốc tế"
+          ],
+          [
+            "Chỉ 112 Sản Phẩm",
+            "70 căn hộ để ở & 42 căn hộ khách sạn - quy mô nhỏ, tính riêng tư cao"
+          ],
+          [
+            "Vận Hành Bởi Savills",
+            "Quản lý vận hành chuyên nghiệp theo chuẩn quốc tế"
+          ],
+          [
+            "Đa Dạng Diện Tích",
+            "Từ 1PN+ 60,5 m² đến duplex/penthouse 482 m²"
+          ]
+        ],
+        "polDoc": "CSBH The Legatus - Tháng 11/2026",
+        "polDate": "Theo Tài Liệu Chủ Đầu Tư Phát Hành Tháng 11/2026",
+        "polScope": "Giá Từ 191 Triệu/m² Thông Thủy, Thanh Toán Theo Tiến Độ, Đã Gồm VAT, Chưa Gồm Chiết Khấu & Quà Tặng",
+        "polHandover": "Dự Kiến Quý II/2028",
+        "polOffers": [
+          [
+            "Chiết Khấu 2%",
+            "Chiết khấu 2% giá trị căn hộ - ưu đãi cho 10 căn hộ đầu tiên"
+          ],
+          [
+            "Gói Hoàn Thiện 2%",
+            "Tặng gói hoàn thiện trị giá 2% giá trị căn hộ - ưu đãi cho 10 căn hộ đầu tiên"
+          ],
+          [
+            "Miễn Phí Dịch Vụ 24 Tháng",
+            "Miễn phí 24 tháng phí dịch vụ - ưu đãi cho 10 căn hộ đầu tiên"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Chuẩn",
+            "Theo Tiến Độ",
+            "Đặt cọc 100 triệu · 20% khi ký HĐMB · 5 đợt 10% (T+60 đến T+420) · 25% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Sớm Trong 15 Ngày",
+            "Chiết Khấu 4%",
+            ""
+          ],
+          [
+            "Thanh Toán Sớm Trong 90 Ngày",
+            "Chiết Khấu 3%",
+            "Đặt cọc 100 triệu · 20% khi ký HĐMB · 30% (T+45) · 20% (T+90) · 25% khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Vay Ngân Hàng",
+            "HTLS & Ân Hạn Nợ Gốc 24 Tháng",
+            "Vay tối đa 70% giá trị căn hộ · 20% khi ký HĐMB · 5% (T+30) · ngân hàng giải ngân 50% & 20% · 5% khi bàn giao"
+          ]
+        ],
+        "polNotes": [
+          [
+            "Tiến độ chi tiết của phương án thanh toán sớm 15 ngày theo phiếu tính giá của chủ đầu tư"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Rivea Residences",
+      "camelSlug": "riveaResidences",
+      "meta": {
+        "loc": "Vĩnh Hưng - Hà Nội",
+        "tag": "Cập Nhật",
+        "desc": "2 tòa tháp căn hộ sở hữu lâu dài, thiết kế bởi AEDAS, cảnh quan Belt Collins",
+        "img": "projects/rivea",
+        "link": "https://rivearesidences.vn/vr-360/",
+        "linkText": "Xem View 360",
+        "role": "advisory",
+        "group": "selling",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "Công Ty TNHH Sản Xuất & Thương Mại Tân Á"
+          ],
+          [
+            "Quy Mô",
+            "2 Tòa Tháp 35 Tầng (6 Tầng Khối Đế), 4 Tầng Hầm"
+          ],
+          [
+            "Sản Phẩm",
+            "618 Căn Hộ: Căn Thường Tầng 7-18, Duplex Tầng 20-35"
+          ],
+          [
+            "Loại Căn",
+            "1PN · 2PN · 3PN · Duplex"
+          ],
+          [
+            "Pháp Lý",
+            "Sở Hữu Lâu Dài"
+          ],
+          [
+            "Bàn Giao",
+            "Quý 2/2029"
+          ],
+          [
+            "Thiết Kế",
+            "Kiến Trúc & Nội Thất AEDAS · Cảnh Quan Belt Collins"
+          ]
+        ],
+        "intro": [
+          [
+            "Rivea Residences là dự án căn hộ sở hữu lâu dài tại phường Vĩnh Hưng, Hà Nội, do công ty TNHH Sản Xuất & Thương Mại Tân Á phát triển. Dự án gồm 2 tòa tháp 35 tầng (6 tầng khối đế, 4 tầng hầm) với 618 căn hộ"
+          ],
+          [
+            "Kiến trúc & nội thất do AEDAS tư vấn thiết kế, cảnh quan bởi Belt Collins. Căn hộ thường bố trí từ tầng 7 - 18 với các loại 1PN, 2PN, 3PN; căn duplex từ tầng 20 - 35. Bàn giao dự kiến Quý 2/2029"
+          ],
+          [
+            "Chính sách tháng 8/2026 mang lại chiết khấu tới 14% theo phương án thanh toán, cùng quà tặng Smart Home & miễn phí gửi ô tô 5 năm"
+          ]
+        ],
+        "highlights": [
+          [
+            "Sở Hữu Lâu Dài",
+            "Pháp lý sở hữu lâu dài, phù hợp an cư & tích lũy tài sản"
+          ],
+          [
+            "Thiết Kế Quốc Tế",
+            "AEDAS (kiến trúc & nội thất) & Belt Collins (cảnh quan)"
+          ],
+          [
+            "Căn Duplex Trên Cao",
+            "Dòng duplex tầng 20 - 35, tầm nhìn thoáng"
+          ],
+          [
+            "View 360",
+            "Tham quan dự án trực tuyến trên website chủ đầu tư"
+          ]
+        ],
+        "polDoc": "Tóm Tắt CSBH Căn Hộ Thường",
+        "polDate": "Áp Dụng Từ 08/08/2026 Đến Khi Có Thông Báo Mới",
+        "polScope": "Dòng Căn Hộ Thường Dự Án Rivea Residences",
+        "polHandover": "Dự Kiến Quý 2/2029",
+        "polOffers": [
+          [
+            "Miễn Phí Dịch Vụ Quản Lý",
+            "36 tháng kể từ ngày nhận bàn giao căn hộ"
+          ],
+          [
+            "Không Nhận Bảo Lãnh Ngân Hàng",
+            "Chiết khấu 1% giá bán (chưa VAT, KPBT)"
+          ],
+          [
+            "Ký VBTT",
+            "Chiết khấu thêm 1% giá bán (chưa VAT, KPBT)"
+          ],
+          [
+            "Miễn Phí Gửi Ô Tô 5 Năm",
+            "Quà tặng trị giá 100 triệu đồng, trừ vào giá bán"
+          ],
+          [
+            "Quà Tặng Smart Home",
+            "Căn 1PN: 150 triệu · căn 2PN: 400 triệu, trừ vào giá bán"
+          ]
+        ],
+        "polPlans": [
+          [
+            "HĐMB - Thanh Toán Tiêu Chuẩn",
+            "Chiết Khấu 4%",
+            ""
+          ],
+          [
+            "HĐMB - Thanh Toán Sớm 50%",
+            "Chiết Khấu 10%",
+            ""
+          ],
+          [
+            "HĐMB - Thanh Toán Sớm 95%",
+            "Chiết Khấu 14%",
+            ""
+          ],
+          [
+            "HĐMB - Ưu Đãi Kép",
+            "Chiết Khấu 6%",
+            "Thanh toán 50% vốn tự có & nhận 50% hỗ trợ lãi suất"
+          ],
+          [
+            "HĐMB - Vay Hỗ Trợ Lãi Suất",
+            "Theo Chính Sách HTLS",
+            ""
+          ],
+          [
+            "TTKQ/VBTT - TT Sớm 20% / Siêu Tốc 30%",
+            "Chiết Khấu 2% / 7%",
+            "Phương án linh hoạt 10% & tiêu chuẩn 20%: 0%"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Park City Hanoi",
+      "camelSlug": "parkCityHanoi",
+      "meta": {
+        "sub": "Lê Trọng Tấn",
+        "loc": "Lê Trọng Tấn, Hà Đông - Hà Nội",
+        "tag": "Đang Mở Bán",
+        "desc": "Khu đô thị xanh quy hoạch đồng bộ trên trục Lê Trọng Tấn, đang ra mắt các phân khu căn hộ mới",
+        "img": "projects/parkCity",
+        "modalImg": "projects/parkCityTown",
+        "link": "https://parkcityhanoi.com.vn/",
+        "linkText": "Website Chủ Đầu Tư",
+        "role": "advisory",
+        "group": "selling",
+        "info": [
+          [
+            "Chủ Đầu Tư",
+            "VIDC - Công Ty CP Phát Triển Đô Thị Quốc Tế Việt Nam"
+          ],
+          [
+            "Vị Trí",
+            "Khu Đô Thị Mới Lê Trọng Tấn, Hà Đông, Hà Nội"
+          ],
+          [
+            "Sản Phẩm",
+            "Biệt Thự, Liền Kề & Các Phân Khu Căn Hộ Cao Tầng"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Noble Palace Tây Thăng Long",
+      "camelSlug": "noblePalaceTayThangLong",
+      "meta": {
+        "loc": "Đan Phượng - Hà Nội",
+        "tag": "Đang Mở Bán",
+        "desc": "Noble Palace Tây Thăng Long tại Đan Phượng - Hà Nội",
+        "img": "projects/nobleTtl",
+        "key": "1",
+        "role": "official",
+        "group": "key",
+        "note": "Giá tham khảo theo tin đăng ngày 11/03/2026 - có thể đã thay đổi. Liên hệ để nhận bảng giá mới nhất",
+        "gallery": [
+          [
+            "projects/noblePalaceTayThangLong/gal124f4d9",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 1"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal2adb899",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 2"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal3c997a3",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 3"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal46d3b16",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 4"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal52e0e61",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 5"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal6ce788a",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 6"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal7e9df88",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 7"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal8d18ceb",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 8"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal9375805",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 9"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal10d07da3",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 10"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal11855dc4",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 11"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal12b452ad",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 12"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal1304e670",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 13"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal14bff355",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 14"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal1590cea0",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 15"
+          ],
+          [
+            "projects/noblePalaceTayThangLong/gal16541279",
+            "Noble Palace Tây Thăng Long - Hình Ảnh 16"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Noble West Lake Hanoi",
+      "camelSlug": "nobleWestLakeHanoi",
+      "meta": {
+        "loc": "Tây Hồ - Hà Nội",
+        "tag": "Sắp Mở Bán",
+        "desc": "Noble West Lake Hanoi tại Tây Hồ - Hà Nội",
+        "img": "projects/westLake",
+        "coming": "1",
+        "role": "strategic",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHE7m5Hq2Y/tE79Qe4Dint9Xm35o78f4w/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Sunshine Continental",
+      "camelSlug": "sunshineContinental",
+      "meta": {
+        "loc": "Trần Bình - Hà Nội",
+        "tag": "Sắp Mở Bán",
+        "desc": "Sunshine Continental tại Trần Bình - Hà Nội",
+        "img": "projects/continental",
+        "coming": "1",
+        "role": "strategic",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHE6mESq2M/mujCl-NKR44C_zTPGxJBUg/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Imperia Sky Park",
+      "camelSlug": "imperiaSkyPark",
+      "meta": {
+        "loc": "An Khánh - Hà Nội",
+        "desc": "Imperia Sky Park tại An Khánh - Hà Nội",
+        "img": "projects/imperia",
+        "role": "advisory",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHGQBcR21M/KxY4vur6pk9Hpe7aImUlDQ/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "MIPEC Tố Hữu",
+      "camelSlug": "mipecToHuu",
+      "meta": {
+        "loc": "Hà Đông - Hà Nội",
+        "desc": "MIPEC Tố Hữu tại Hà Đông - Hà Nội",
+        "img": "projects/mipec",
+        "role": "advisory",
+        "group": "other",
+        "gallery": [
+          [
+            "projects/mipecToHuu/gal1f4e67d",
+            "MIPEC Tố Hữu - Hình Ảnh 1"
+          ],
+          [
+            "projects/mipecToHuu/gal2f104c7",
+            "MIPEC Tố Hữu - Hình Ảnh 2"
+          ],
+          [
+            "projects/mipecToHuu/gal36f1ec0",
+            "MIPEC Tố Hữu - Hình Ảnh 3"
+          ],
+          [
+            "projects/mipecToHuu/gal414af8c",
+            "MIPEC Tố Hữu - Hình Ảnh 4"
+          ],
+          [
+            "projects/mipecToHuu/gal5109342",
+            "MIPEC Tố Hữu - Hình Ảnh 5"
+          ],
+          [
+            "projects/mipecToHuu/gal63ceb2a",
+            "MIPEC Tố Hữu - Hình Ảnh 6"
+          ],
+          [
+            "projects/mipecToHuu/gal70fb497",
+            "MIPEC Tố Hữu - Hình Ảnh 7"
+          ],
+          [
+            "projects/mipecToHuu/gal8d6bb90",
+            "MIPEC Tố Hữu - Hình Ảnh 8"
+          ],
+          [
+            "projects/mipecToHuu/gal9ba2e61",
+            "MIPEC Tố Hữu - Hình Ảnh 9"
+          ],
+          [
+            "projects/mipecToHuu/gal10cf7fc4",
+            "MIPEC Tố Hữu - Hình Ảnh 10"
+          ],
+          [
+            "projects/mipecToHuu/gal118ff593",
+            "MIPEC Tố Hữu - Hình Ảnh 11"
+          ],
+          [
+            "projects/mipecToHuu/gal12a40c6c",
+            "MIPEC Tố Hữu - Hình Ảnh 12"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Noble Palace Long Biên",
+      "camelSlug": "noblePalaceLongBien",
+      "meta": {
+        "loc": "Long Biên - Hà Nội",
+        "desc": "Noble Palace Long Biên là dự án thuộc thương hiệu Noble tại Long Biên, gồm các phân khu Artemis Palace & Venus Palace, được miễn phí dịch vụ vận hành 5 sao trong 36 tháng",
+        "img": "projects/nobleLb",
+        "role": "official",
+        "group": "selling",
+        "intro": [
+          [
+            "Noble Palace Long Biên là dự án thuộc thương hiệu Noble tại Long Biên, gồm các phân khu Artemis Palace & Venus Palace, được miễn phí dịch vụ vận hành 5 sao trong 36 tháng"
+          ],
+          [
+            "ABC SKY là đại lý phân phối chính thức của dự án (thông báo hợp tác 04/2026). Liên hệ để nhận quỹ căn & chính sách mới nhất"
+          ]
+        ],
+        "highlights": [
+          [
+            "Palace Privilege",
+            "Chiết khấu riêng theo phân khu Artemis & Venus"
+          ],
+          [
+            "Gói Nội Thất 20 Triệu/m²",
+            "Tặng khi chọn thanh toán sớm"
+          ],
+          [
+            "Vận Hành 5 Sao",
+            "Miễn phí 36 tháng từ ngày bàn giao"
+          ],
+          [
+            "Vay 0% Lãi Suất",
+            "Hỗ trợ tối đa 70% giá trị HĐCN"
+          ]
+        ],
+        "polDoc": "CSBH Tháng 12/2025",
+        "polDate": "Áp Dụng Từ 22/12/2025 - Vui Lòng Liên Hệ Để Xác Nhận Chính Sách Hiện Hành",
+        "polScope": "Các Sản Phẩm Dự Án Noble Palace Long Biên",
+        "polHandover": "Theo Thông Báo Của Chủ Đầu Tư",
+        "polStale": "1",
+        "polOffers": [
+          [
+            "Booking Sớm",
+            "Chiết khấu 1% tổng giá trị sản phẩm (chưa VAT, KPBT)"
+          ],
+          [
+            "Palace Privilege",
+            "Artemis Palace chiết khấu 1,5% · Venus Palace chiết khấu 1%"
+          ],
+          [
+            "Dịch Vụ Vận Hành 5*",
+            "Miễn phí quản lý vận hành 36 tháng từ ngày bàn giao"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Chuẩn",
+            "Chiết Khấu Thanh Toán Sớm 9%/năm",
+            "Đặt cọc 500 triệu · 30% · 40% · 30% theo thông báo bàn giao"
+          ],
+          [
+            "Thanh Toán Sớm",
+            "Tặng Gói Nội Thất 20 Triệu/m²",
+            "50% khi ký VBTT · 50% khi ký HĐCN (hoặc trừ thẳng giá trị gói vào giá)"
+          ],
+          [
+            "Vay Ngân Hàng",
+            "Lãi Suất 0%",
+            "Vay tối đa 70% giá trị HĐCN theo ngân hàng chỉ định"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Noble Crystal Long Biên",
+      "camelSlug": "nobleCrystalLongBien",
+      "meta": {
+        "loc": "Long Biên - Hà Nội",
+        "desc": "Noble Crystal Long Bien WorldHotels Residences là dự án căn hộ hàng hiệu của thương hiệu Noble tại Long Biên. ABC SKY là đại lý phân phối chính thức của dự án (thông báo hợp tác 04/2026)",
+        "img": "projects/crystal",
+        "key": "1",
+        "role": "official",
+        "group": "key",
+        "note": "Loại căn theo mặt bằng điển hình tòa Emirates (tài liệu ngày 22/11/2025). Diện tích & giá từng căn theo bảng hàng hiện hành",
+        "intro": [
+          [
+            "Noble Crystal Long Bien WorldHotels Residences là dự án căn hộ hàng hiệu của thương hiệu Noble tại Long Biên. ABC SKY là đại lý phân phối chính thức của dự án (thông báo hợp tác 04/2026)"
+          ],
+          [
+            "Theo mặt bằng điển hình tòa Emirates, dự án có các dòng căn hộ 1, 3 & 4 phòng ngủ. Liên hệ để nhận mặt bằng, bảng hàng & chính sách bán hàng hiện hành"
+          ]
+        ],
+        "highlights": [
+          [
+            "Thương Hiệu Noble",
+            "Dòng bất động sản hàng hiệu vận hành chuẩn WorldHotels"
+          ],
+          [
+            "Tòa Emirates & Atlantis",
+            "Mặt bằng căn hộ 1PN, 3PN, 4PN"
+          ],
+          [
+            "Đại Lý Chính Thức",
+            "ABC SKY là đại lý phân phối chính thức của dự án"
+          ],
+          [
+            "Long Biên",
+            "Khu Đông đang tăng tốc hạ tầng"
+          ]
+        ],
+        "canva": "https://www.canva.com/design/DAHEieEpF84/rswgRgYvRWBfSF89Q3brwA/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "The Flame Vine",
+      "camelSlug": "theFlameVine",
+      "meta": {
+        "loc": "Hoài Đức - Hà Nội",
+        "desc": "The Flame Vine tại Hoài Đức - Hà Nội",
+        "img": "projects/flameVine",
+        "role": "advisory",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHEcwlNsHU/ejBtA8f8-Btv_P3W3J3HjQ/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Sunshine Legend City",
+      "camelSlug": "sunshineLegendCity",
+      "meta": {
+        "loc": "Nghĩa Trụ - Hưng Yên",
+        "tag": "Đang Mở Bán",
+        "desc": "Sunshine Legend City là đô thị sinh thái tích hợp nghệ thuật di sản & công nghệ tại xã Nghĩa Trụ, Hưng Yên, quy mô gần 50 ha với gần 8.000 sản phẩm: căn hộ, căn hộ dịch vụ, văn phòng, biệt thự & shophouse",
+        "img": "projects/legend",
+        "role": "strategic",
+        "group": "key",
+        "note": "Giá tham khảo theo tin đăng ngày 14/03/2026 - có thể đã thay đổi. Liên hệ để nhận bảng giá mới nhất",
+        "intro": [
+          [
+            "Sunshine Legend City là đô thị sinh thái tích hợp nghệ thuật di sản & công nghệ tại xã Nghĩa Trụ, Hưng Yên, quy mô gần 50 ha với gần 8.000 sản phẩm: căn hộ, căn hộ dịch vụ, văn phòng, biệt thự & shophouse"
+          ],
+          [
+            "Dự án nằm sát cao tốc Hà Nội - Hải Phòng, giữa Vành đai 4 & Vành đai 3.5, chưa tới 20 phút tới Hồ Hoàn Kiếm. Dòng sông Cửu An dài gần 2 km chạy dọc mặt tiền, tái hiện tinh thần thương cảng Phố Hiến"
+          ],
+          [
+            "Căn hộ thuộc dòng “Sunshine City” cho thế hệ trẻ: Smart Apartment bàn giao từ cơ bản đến full nội thất, đa dạng từ studio đến Sky Villa, giá chỉ từ khoảng 1,9 tỷ đồng"
+          ]
+        ],
+        "highlights": [
+          [
+            "3 Phân Khu",
+            "Legend · Riviera · Wonder Island"
+          ],
+          [
+            "Full Nội Thất",
+            "Suofeiya, Haier; thiết bị Grohe, Bosch, Hafele, Kohler"
+          ],
+          [
+            "Tiện Ích Di Sản",
+            "Quảng trường Legacy, Legend Center, Clubhouse, Sky Pool"
+          ],
+          [
+            "Giá Từ 1,9 Tỷ",
+            "Studio từ 29 m² - phù hợp người trẻ an cư"
+          ]
+        ],
+        "canva": "https://www.canva.com/design/DAHEdn2RzVc/RmdSXoBLgoHnVxbqtjYIZQ/view?embed",
+        "city": "Hưng Yên"
+      }
+    },
+    {
+      "title": "The Pearl Rivera",
+      "camelSlug": "thePearlRivera",
+      "meta": {
+        "loc": "Mê Linh - Hà Nội",
+        "desc": "The Pearl Rivera tại Mê Linh - Hà Nội",
+        "img": "projects/pearl",
+        "role": "advisory",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHEdF_eyU8/T1jF7p_07id4u2kLbFE0yQ/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Sunshine River Park",
+      "camelSlug": "sunshineRiverPark",
+      "meta": {
+        "loc": "Phú Thượng - Hà Nội",
+        "desc": "Sunshine River Park là dự án căn hộ & penthouse tại Phú Thượng, Hà Nội, đang áp dụng chính sách bán hàng giai đoạn 1 tháng 6/2026",
+        "img": "projects/riverPark",
+        "role": "official",
+        "group": "selling",
+        "intro": [
+          [
+            "Sunshine River Park là dự án căn hộ & penthouse tại Phú Thượng, Hà Nội, đang áp dụng chính sách bán hàng giai đoạn 1 tháng 6/2026"
+          ],
+          [
+            "Căn hộ bàn giao nội thất cơ bản, ký HĐMB dự kiến quý I/2027 & bàn giao dự kiến quý III/2028. Khách hàng có thể chọn thanh toán chuẩn, thanh toán sớm hoặc vay ngân hàng với hỗ trợ lãi suất 0% trong 24 tháng"
+          ]
+        ],
+        "highlights": [
+          [
+            "Chiết Khấu Tới 12%",
+            "Khi chọn thanh toán sớm 95%"
+          ],
+          [
+            "Đặt Mua Từ 200 Triệu",
+            "Mức đặt mua ban đầu linh hoạt"
+          ],
+          [
+            "Quản Lý Miễn Phí 3 Năm",
+            "Gói dịch vụ quản lý tặng kèm"
+          ],
+          [
+            "Lãi Suất Bình Ổn",
+            "Trần 8%/năm thêm 24 tháng sau thời gian 0%"
+          ]
+        ],
+        "polDoc": "CSBH Số 795/2026/CSBH/NOBLEX - Giai Đoạn 1",
+        "polDate": "Áp Dụng Từ 25/06/2026 Đến Khi Có Thông Báo Mới",
+        "polScope": "Căn Hộ / Penthouse - Bàn Giao Nội Thất Cơ Bản",
+        "polHandover": "Dự Kiến Quý III/2028",
+        "polOffers": [
+          [
+            "Gói Dịch Vụ Quản Lý",
+            "Miễn phí 3 năm kể từ ngày nhận bàn giao"
+          ],
+          [
+            "NobleX Home+",
+            "8%/năm × 25% giá trị BĐS × số ngày từ khi đủ 25% đến khi ký HĐMB, trừ vào giá trị căn hộ"
+          ]
+        ],
+        "polPlans": [
+          [
+            "Thanh Toán Chuẩn",
+            "Chiết Khấu 4%",
+            "Đặt mua 200 triệu · 10% + 15% trước HĐMB · 30% khi ký HĐMB · các đợt 10% · 30% + KPBT khi bàn giao · 5% khi nhận sổ"
+          ],
+          [
+            "Thanh Toán Sớm 95%",
+            "Chiết Khấu 12%",
+            "95% giá trị HĐMB tại thời điểm ký HĐMB (dự kiến quý I/2027)"
+          ],
+          [
+            "Vay Ngân Hàng",
+            "Lãi Suất 0% Trong 24 Tháng",
+            "Vay tối đa 70% giá trị HĐMB · ân hạn nợ gốc · sau đó trần 8%/năm thêm 24 tháng"
+          ]
+        ],
+        "polNotes": [
+          [
+            "5% giá trị HĐMB cuối được ký hợp đồng vay, hưởng lãi 11%/năm đến khi nhận sổ"
+          ]
+        ],
+        "canva": "https://www.canva.com/design/DAHE7IQFFT4/K3-G77juO3X7CfFsqkAbgg/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Hateco Đông Anh",
+      "camelSlug": "hatecoDongAnh",
+      "meta": {
+        "loc": "Đông Anh - Hà Nội",
+        "tag": "Sắp Mở Bán",
+        "desc": "Hateco Đông Anh tại Đông Anh - Hà Nội",
+        "img": "projects/hateco",
+        "coming": "1",
+        "role": "advisory",
+        "group": "other",
+        "canva": "https://www.canva.com/design/DAHEwXvWFYI/M0sa4SKh1xKz2m0RZ3vi2g/view?embed",
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Phú Thị Riverside",
+      "camelSlug": "phuThiRiverside",
+      "meta": {
+        "sub": "Gia Lâm",
+        "loc": "Gia Lâm - Hà Nội",
+        "tag": "Đang Mở Bán",
+        "desc": "Khu nhà ở thấp tầng quy mô ~5,21 ha gồm ~182 sản phẩm liền kề & shophouse tại phía Đông Hà Nội, do Tập đoàn PC1 làm chủ đầu tư",
+        "img": "projects/phuThiRiverside",
+        "modalImg": "projects/phuThiRiverside",
+        "role": "advisory",
+        "group": "selling",
+        "note": "Thông tin tổng hợp từ bài phân tích thị trường ABC SKY (04/2026). Liên hệ để nhận bảng hàng & chính sách mới nhất từ chủ đầu tư",
+        "info": [
+          [
+            "Vị Trí",
+            "Khu Vực Phú Thị, Gia Lâm, Hà Nội (Khu Đông)"
+          ],
+          [
+            "Chủ Đầu Tư",
+            "Công Ty Cổ Phần Tập Đoàn PC1"
+          ],
+          [
+            "Quy Mô",
+            "52.111,1 m² (~5,21 ha)"
+          ],
+          [
+            "Số Lượng Sản Phẩm",
+            "~182 Căn Nhà Ở Thấp Tầng (Liền Kề, Shophouse)"
+          ],
+          [
+            "Pháp Lý",
+            "Sở Hữu Lâu Dài"
+          ],
+          [
+            "Tầm Giá Tham Khảo",
+            "Khoảng 10 - 15 Tỷ Đồng"
+          ]
+        ],
+        "intro": [
+          [
+            "Phú Thị Riverside là khu nhà ở thấp tầng quy mô vừa tại Gia Lâm (phía Đông Hà Nội), do Công ty Cổ phần Tập đoàn PC1 phát triển trên diện tích khoảng 52.111,1 m² (5,21 ha) với khoảng 182 sản phẩm"
+          ],
+          [
+            "Dự án hướng tới nhóm khách hàng ưu tiên nhu cầu ở thực, pháp lý sở hữu lâu dài, không gian yên tĩnh & khả năng khai thác kinh doanh vừa phải trong tầm ngân sách 10 - 15 tỷ đồng"
+          ]
+        ],
+        "highlights": [
+          [
+            "Quy Mô Tinh Gọn",
+            "Chỉ ~182 sản phẩm thấp tầng trên diện tích 5,21 ha, cộng đồng cư dân chọn lọc"
+          ],
+          [
+            "Pháp Lý Lâu Dài",
+            "Sản phẩm thấp tầng sở hữu lâu dài, dễ tích sản & chuyển nhượng"
+          ],
+          [
+            "Vị Trí Khu Đông",
+            "Hưởng lợi trực tiếp từ làn sóng hạ tầng cầu nối & quá trình đô thị hóa Gia Lâm"
+          ]
+        ],
+        "gallery": [
+          [
+            "projects/phuThiRiverside",
+            "Phú Thị Riverside – Vị Trí & Tổng Quan"
+          ]
+        ],
+        "city": "Hà Nội"
+      }
+    },
+    {
+      "title": "Thanh Xuân Valley",
+      "camelSlug": "thanhXuanValley",
+      "meta": {
+        "sub": "Phú Thọ",
+        "loc": "Xuân Hòa - Phú Thọ",
+        "tag": "Đang Mở Bán",
+        "desc": "Khu đô thị sinh thái & biệt thự nghỉ dưỡng giữa rừng thông do BIM Land phát triển; ABC SKY ghi nhận giao dịch vinh danh ~19 tỷ đồng (03/2026)",
+        "img": "projects/thanhXuanValley",
+        "modalImg": "projects/thanhXuanValley",
+        "role": "advisory",
+        "group": "selling",
+        "note": "Thông tin tổng hợp từ dữ liệu giao dịch của ABC SKY (03/2026). Liên hệ để nhận quỹ căn đẹp & chính sách bán hàng mới nhất",
+        "info": [
+          [
+            "Vị Trí",
+            "Phường Xuân Hòa, Phú Thọ (Giáp Ranh Hà Nội)"
+          ],
+          [
+            "Chủ Đầu Tư",
+            "BIM Land (Thành Viên BIM Group)"
+          ],
+          [
+            "Loại Hình",
+            "Biệt Thự Nghỉ Dưỡng & Khu Đô Thị Sinh Thái"
+          ],
+          [
+            "Dấu Ấn ABC SKY",
+            "Vinh Danh Giao Dịch ~19 Tỷ Đồng (03/2026)"
+          ]
+        ],
+        "intro": [
+          [
+            "Thanh Xuân Valley là khu đô thị sinh thái & biệt thự nghỉ dưỡng nổi bật phía Bắc Hà Nội, tọa lạc tại phường Xuân Hòa, tỉnh Phú Thọ do BIM Land phát triển"
+          ],
+          [
+            "Tháng 03/2026, ABC SKY ghi nhận dấu ấn mở bát đầu năm với giao dịch gần 19 tỷ đồng tại dự án - minh chứng cho sức hút của bất động sản sinh thái cao cấp với nhóm khách hàng mua ở & nghỉ dưỡng"
+          ]
+        ],
+        "highlights": [
+          [
+            "Không Gian Sinh Thái",
+            "Cảnh quan thung lũng xanh, phù hợp an cư cuối tuần & tích sản dài hạn"
+          ],
+          [
+            "Chủ Đầu Tư Uy Tín",
+            "Phát triển bởi BIM Land - thương hiệu bất động sản nghỉ dưỡng hàng đầu Việt Nam"
+          ],
+          [
+            "Dấu Ấn Giao Dịch Thực Tế",
+            "ABC SKY vinh danh giao dịch ~19 tỷ đồng ngay tháng 03/2026"
+          ]
+        ],
+        "gallery": [
+          [
+            "projects/thanhXuanValley",
+            "Biệt Thự Nghỉ Dưỡng Thanh Xuân Valley"
+          ]
+        ],
+        "city": "Phú Thọ"
+      }
+    }
+  ],
+  "banners": [
+    {
+      "title": "Gamuda Central Park",
+      "meta": {
+        "project": "Gamuda Central Park",
+        "img": "banners/gamudaCp",
+        "pos": "82% 50%",
+        "eyebrow": "Tiêu Điểm · Nhận Booking · Yên Sở, Hà Nội",
+        "title": "Gamuda <em>Central Park</em>",
+        "sub": "Parktopia bên công viên Yên Sở - 3 tòa tháp Arden, Brighton, Claremont của Gamuda Land, mở đầu với tháp Brighton 980 căn hộ",
+        "facts": [
+          [
+            "3,6 ha",
+            "Tổng Diện Tích"
+          ],
+          [
+            "23%",
+            "Mật Độ Xây Dựng"
+          ],
+          [
+            "980",
+            "Căn Hộ Tháp Brighton"
+          ],
+          [
+            "Q4/2029",
+            "Bàn Giao Dự Kiến"
+          ]
+        ],
+        "label": "3 Tòa Tháp",
+        "lead": "Cạnh công viên Yên Sở, phường Yên Sở - lá phổi xanh phía Nam Hà Nội, trong hệ sinh thái Gamuda City của Gamuda Land",
+        "cards": [
+          [
+            "Cây",
+            "Arden",
+            "Tượng trưng cho sự sinh sôi, kết nối & trường tồn"
+          ],
+          [
+            "Ánh Sáng",
+            "Brighton",
+            "Ra mắt đầu tiên với 980 căn hộ, 29 căn mỗi sàn, 12 thang máy"
+          ],
+          [
+            "Nước",
+            "Claremont",
+            "Tượng trưng cho sự dịu dàng & nuôi dưỡng"
+          ]
+        ],
+        "lTitle": "Căn Hộ Chuẩn Xanh EDGE",
+        "lText": "Tháp Brighton có studio đến 3PN (35,8 - 99,2 m² thông thủy), bàn giao hoàn thiện với bếp Bosch/Teka, thiết bị vệ sinh Grohe/Toto, điều hòa Daikin/Panasonic",
+        "lPills": [
+          [
+            "Studio"
+          ],
+          [
+            "1PN"
+          ],
+          [
+            "2PN"
+          ],
+          [
+            "3PN"
+          ],
+          [
+            "4PN"
+          ],
+          [
+            "Duplex"
+          ]
+        ],
+        "rTitle": "Khoảng 50 Tiện Ích",
+        "rText": "Tiện ích tầng 1 & tầng 6, cùng 5 phương án thanh toán dự kiến từ 10% khi ký HĐMB",
+        "rPills": [
+          [
+            "Bể Bơi Olympic"
+          ],
+          [
+            "Sân Tennis"
+          ],
+          [
+            "Pickleball"
+          ],
+          [
+            "Sunken Lounge"
+          ],
+          [
+            "Rạp Chiếu Phim Ngoài Trời"
+          ],
+          [
+            "Phòng Học Cá Nhân"
+          ]
+        ],
+        "ctaText": "Xem Dự Án",
+        "ctaType": "modal"
+      }
+    },
+    {
+      "title": "Maison Privée",
+      "meta": {
+        "project": "Maison Privée",
+        "img": "banners/maisonMp",
+        "eyebrow": "Tiêu Điểm · Nhận Booking · Ciputra, Phú Thượng",
+        "title": "Maison <em>Privée</em>",
+        "sub": "Dự án biểu tượng mới của CapitaLand - 2 tòa tháp M & P nối bằng cầu ánh sao, căn hộ diện tích lớn bàn giao hoàn thiện giữa lòng Ciputra",
+        "facts": [
+          [
+            "0,8 ha",
+            "Diện Tích Khu Đất"
+          ],
+          [
+            "490",
+            "Căn Hộ 2PN+ Đến Penthouse"
+          ],
+          [
+            "68",
+            "Tiện Ích Đa Tầng"
+          ],
+          [
+            "Q4/2029",
+            "Bàn Giao Dự Kiến"
+          ]
+        ],
+        "label": "3 Điểm Nhấn",
+        "lead": "Trong khu đô thị Ciputra, phường Phú Thượng - khoảng 20 phút tới Hồ Gươm & sân bay Nội Bài, gần các tuyến Metro số 2, 6, 10 & 14",
+        "cards": [
+          [
+            "Kiến Trúc",
+            "Twin Towers M & P",
+            "Hai tòa tháp nối bằng cầu ánh sao trên cao: tòa M 308 căn, tòa P 182 căn, mật độ xây dựng 35%"
+          ],
+          [
+            "Dòng Sản Phẩm",
+            "Maison Privée Reserve",
+            "Tòa P: 100% căn hộ có sảnh thang máy riêng & hệ thống cấp khí tươi"
+          ],
+          [
+            "Chủ Đầu Tư",
+            "CapitaLand Development",
+            "Liên doanh cùng Mitsubishi Estate Asia & Nomura Real Estate Development"
+          ]
+        ],
+        "lTitle": "Căn Hộ Diện Tích Lớn, Bàn Giao Hoàn Thiện",
+        "lText": "Kiến trúc P&T, nội thất Steve Leung Design & PTANG Studio, cảnh quan Redlandscape - 490 căn hộ từ 2PN+ (~98 m²) đến duplex & penthouse, thiết bị Franke, Villeroy & Boch, V-ZUG",
+        "lPills": [
+          [
+            "2PN+"
+          ],
+          [
+            "3PN+"
+          ],
+          [
+            "4PN+"
+          ],
+          [
+            "Duplex"
+          ],
+          [
+            "Penthouse"
+          ]
+        ],
+        "rTitle": "68 Tiện Ích Đa Tầng",
+        "rText": "Từ Privée Oasis tầng 1, Wellness Suite tầng 2 đến The Crest tầng 35, cùng hệ sinh thái Ciputra: Lotte Mall West Lake, Vincom Plaza, Thiso Mall, công viên Hòa Bình",
+        "rPills": [
+          [
+            "Private Car Garage"
+          ],
+          [
+            "Pearl Infinity Pool"
+          ],
+          [
+            "Starlight Bridge"
+          ],
+          [
+            "Wellness Suite"
+          ],
+          [
+            "Whisky Club"
+          ],
+          [
+            "3D Golf Simulator"
+          ],
+          [
+            "Serene Courtyard"
+          ]
+        ],
+        "ctaText": "Xem View 360",
+        "ctaType": "link",
+        "ctaLink": "https://maisonprivee.vn/"
+      }
+    },
+    {
+      "title": "Noble Crystal Tây Hồ",
+      "meta": {
+        "project": "Noble Crystal Tây Hồ",
+        "img": "banners/crystalTayHo",
+        "eyebrow": "Tiêu Điểm · Căn Hộ Hàng Hiệu · Ciputra, Phú Thượng",
+        "title": "Noble Crystal <em>Tây Hồ</em>",
+        "sub": "Căn hộ hàng hiệu vận hành theo chuẩn WorldHotels, tầm view sông Hồng, Hồ Tây & cầu Nhật Tân",
+        "facts": [
+          [
+            "~5 ha",
+            "Quy Mô Dự Án"
+          ],
+          [
+            "5",
+            "Tòa Tháp 40 Tầng"
+          ],
+          [
+            "60",
+            "Dinh Thự Mặt Đất"
+          ],
+          [
+            "WorldHotels",
+            "Đơn Vị Vận Hành"
+          ]
+        ],
+        "label": "3 Dòng Sản Phẩm",
+        "lead": "Lô CT-02A, khu đô thị Ciputra, phường Phú Thượng - tầm nhìn sông Hồng, Hồ Tây & cầu Nhật Tân",
+        "cards": [
+          [
+            "Cao Tầng",
+            "Căn Hộ Hàng Hiệu",
+            "5 tòa tháp 40 tầng, quản lý vận hành theo tiêu chuẩn WorldHotels Residences"
+          ],
+          [
+            "Trên Không",
+            "Sky Villa",
+            "Dòng sản phẩm Sky Villa - không gian biệt thự giữa tầng không"
+          ],
+          [
+            "Thấp Tầng",
+            "Dinh Thự Mặt Đất",
+            "60 dinh thự đơn lập & song lập trong quần thể dự án"
+          ]
+        ],
+        "lTitle": "Chuẩn Sống Hàng Hiệu WorldHotels",
+        "lText": "Dự án của Công ty CP BĐS Wonderland (Sunshine Group) thuộc thương hiệu Noble - dòng bất động sản hàng hiệu, vận hành theo chuẩn khách sạn quốc tế",
+        "lPills": [
+          [
+            "Căn Hộ Hàng Hiệu"
+          ],
+          [
+            "Sky Villa"
+          ],
+          [
+            "Biệt Thự Đơn Lập"
+          ],
+          [
+            "Biệt Thự Song Lập"
+          ]
+        ],
+        "rTitle": "Vị Trí & Tầm Nhìn",
+        "rText": "Nằm trong khu đô thị Ciputra đã hoàn thiện hạ tầng, giữa hai mặt nước lớn của Thủ đô",
+        "rPills": [
+          [
+            "View Sông Hồng"
+          ],
+          [
+            "View Hồ Tây"
+          ],
+          [
+            "Cầu Nhật Tân"
+          ],
+          [
+            "Khu Đô Thị Ciputra"
+          ]
+        ],
+        "ctaText": "Thông Tin Dự Án",
+        "ctaType": "modal"
+      }
+    },
+    {
+      "title": "Sunshine Legend City",
+      "meta": {
+        "project": "Sunshine Legend City",
+        "img": "banners/legend",
+        "eyebrow": "Đang Mở Bán · Nghĩa Trụ, Hưng Yên",
+        "title": "Sunshine <em>Legend City</em>",
+        "sub": "Đô thị sinh thái tích hợp nghệ thuật di sản & công nghệ thời đại, nơi tinh thần thương cảng Phố Hiến được tái hiện bên dòng sông Cửu An",
+        "facts": [
+          [
+            "~50 ha",
+            "Tổng Diện Tích Quy Hoạch"
+          ],
+          [
+            "~8.000",
+            "Sản Phẩm"
+          ],
+          [
+            "< 20 Phút",
+            "Tới Hồ Hoàn Kiếm"
+          ],
+          [
+            "~2 Km",
+            "Sông Cửu An Trước Mặt Tiền"
+          ]
+        ],
+        "label": "3 Phân Khu",
+        "lead": "Nằm sát cao tốc Hà Nội - Hải Phòng, giữa Vành đai 4 & Vành đai 3.5, tại hợp điểm tam giác kinh tế phía Đông Hà Nội",
+        "cards": [
+          [
+            "Phân Khu",
+            "Legend",
+            "Tổ hợp tháp thương mại - dịch vụ, văn phòng & căn hộ cao cấp, nổi bật với quảng trường Legacy"
+          ],
+          [
+            "Phân Khu",
+            "Riviera",
+            "Bộ sưu tập biệt thự, shophouse & tuyến phố thương mại view sông dọc đại lộ"
+          ],
+          [
+            "Phân Khu",
+            "Wonder Island",
+            "Bộ sưu tập biệt thự đảo, biệt thự ven hồ & shophouse view sông"
+          ]
+        ],
+        "lTitle": "Căn Hộ Thông Minh, Bàn Giao Full Nội Thất",
+        "lText": "Dòng sản phẩm “Sunshine City” cho thế hệ Millennials & Gen Z: căn hộ Smart Apartment hoàn thiện từ cơ bản đến full nội thất (Suofeiya, Haier), thiết bị từ Grohe, Bosch, Hafele, Kohler… Cùng hệ thống nhà thông minh điều khiển ánh sáng, điều hòa, an ninh",
+        "lPills": [
+          [
+            "Studio"
+          ],
+          [
+            "1PN · 1PN+"
+          ],
+          [
+            "2PN"
+          ],
+          [
+            "3PN"
+          ],
+          [
+            "Sky Villa"
+          ]
+        ],
+        "rTitle": "Tiện Ích Nội Khu",
+        "rText": "Chuỗi tiện ích nghỉ dưỡng & văn hóa liên hoàn quanh dòng sông di sản",
+        "rPills": [
+          [
+            "Quảng Trường Legacy"
+          ],
+          [
+            "Legend Center"
+          ],
+          [
+            "Clubhouse"
+          ],
+          [
+            "Sky Pool · Sky Bar"
+          ],
+          [
+            "Nhạc Nước"
+          ],
+          [
+            "Trường Liên Cấp Quốc Tế"
+          ],
+          [
+            "GenZ Hub"
+          ],
+          [
+            "Phố Đi Bộ Ven Sông"
+          ],
+          [
+            "Kayak"
+          ],
+          [
+            "Zen Walk"
+          ]
+        ],
+        "ctaText": "Xem Căn Đang Bán",
+        "ctaType": "filter"
+      }
+    }
+  ],
+  "privacy": "<p>Chính sách này giải thích website <strong>{{site}}</strong> của {{brand}} thu thập dữ liệu nào, dùng để làm gì và bạn có những quyền gì, theo <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong> và <strong>Nghị định 356/2025/NĐ-CP</strong>.</p><h2>1. Dữ liệu chúng tôi thu thập</h2><h3>a. Dữ liệu bạn tự nguyện gửi qua form tư vấn</h3><ul><li>Họ và tên</li><li>Số điện thoại</li><li>Dự án hoặc sản phẩm bạn quan tâm</li><li>Nội dung lời nhắn (nếu có)</li><li>Đường dẫn trang bạn gửi form và thời gian gửi</li></ul><h3>b. Dữ liệu kỹ thuật</h3><ul><li>Khi bạn gửi form, địa chỉ IP và số điện thoại được chuyển thành mã băm và lưu tạm khoảng 10 phút để chống gửi spam</li><li>Máy chủ lưu trữ website có thể ghi nhật ký truy cập tiêu chuẩn (địa chỉ IP, trình duyệt, thời gian truy cập) để vận hành và bảo mật</li><li>Mỗi bài viết có bộ đếm lượt xem tổng, không gắn với danh tính người đọc</li></ul><p>Website <strong>không</strong> yêu cầu quyền truy cập vị trí, <strong>không</strong> yêu cầu tạo tài khoản và <strong>không</strong> thu thập dữ liệu cá nhân nhạy cảm như thông tin sức khỏe, sinh trắc học hay tài khoản ngân hàng. Vui lòng không gửi các thông tin này trong phần lời nhắn.</p><h2>2. Mục đích sử dụng</h2><ul><li>Liên hệ lại và tư vấn đúng dự án, sản phẩm bạn quan tâm</li><li>Gửi bảng giá, chính sách bán hàng khi bạn yêu cầu</li><li>Theo dõi tình trạng chăm sóc khách hàng trong nội bộ</li><li>Chống spam và bảo đảm an toàn cho website</li></ul><h2>3. Cơ sở xử lý dữ liệu</h2><p>Chúng tôi xử lý dữ liệu trên cơ sở <strong>sự đồng ý của bạn</strong> khi bạn chủ động điền và gửi form, hoặc trong các trường hợp khác mà pháp luật cho phép. Bạn có thể rút lại sự đồng ý bất kỳ lúc nào; việc rút lại không ảnh hưởng đến các xử lý đã thực hiện trước đó.</p><h2>4. Chia sẻ dữ liệu</h2><p>Chúng tôi không bán dữ liệu cá nhân. Dữ liệu chỉ được chia sẻ với:</p><ul><li>Nhân viên {{brand}} phụ trách tư vấn cho bạn</li><li>Nhà cung cấp dịch vụ kỹ thuật giúp vận hành website, email và lưu trữ dữ liệu khách hàng</li><li>Chủ đầu tư hoặc đơn vị phân phối dự án, khi bạn đồng ý để tiến hành giao dịch</li><li>Cơ quan nhà nước có thẩm quyền theo quy định pháp luật</li></ul><h2>5. Lưu trữ và bảo mật</h2><ul><li>Dữ liệu từ form được lưu trong hệ thống quản trị website, chỉ người được cấp quyền mới truy cập được</li><li>Dữ liệu được giữ trong thời gian cần thiết để tư vấn cho bạn hoặc theo yêu cầu của pháp luật, và được xóa khi bạn yêu cầu, trừ trường hợp pháp luật buộc phải lưu giữ</li><li>Chúng tôi áp dụng các biện pháp kỹ thuật và quản lý phù hợp để bảo vệ dữ liệu, tuy nhiên không phương thức truyền tải nào qua Internet an toàn tuyệt đối</li></ul><h2>6. Cookie và bộ nhớ trình duyệt</h2><p>Giao diện website không dùng cookie quảng cáo hay công cụ phân tích hành vi người dùng. Website chỉ lưu trên trình duyệt của bạn:</p><ul><li>Ngôn ngữ bạn đã chọn</li><li>Danh sách dự án bạn đang so sánh</li><li>Đánh dấu tạm bài viết bạn đã đọc để không đếm trùng lượt xem</li></ul><p>Bạn có thể xóa các thông tin này bất kỳ lúc nào trong cài đặt trình duyệt.</p><h2>7. Dịch vụ của bên thứ ba</h2><p>Bản đồ Google Maps và một số tài liệu dự án chỉ được tải khi bạn bấm xem. Các liên kết Zalo, Messenger, Facebook, YouTube và TikTok đưa bạn sang nền tảng khác. Khi sử dụng những dịch vụ này, nhà cung cấp tương ứng có thể thu thập dữ liệu theo chính sách riêng của họ.</p><h2>8. Quyền của bạn</h2><ul><li>Được biết về hoạt động xử lý dữ liệu cá nhân của mình</li><li>Đồng ý, không đồng ý hoặc rút lại sự đồng ý</li><li>Xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu</li><li>Yêu cầu cung cấp, xóa, hạn chế xử lý hoặc phản đối xử lý dữ liệu</li><li>Khiếu nại, tố cáo, khởi kiện và yêu cầu bồi thường thiệt hại theo quy định pháp luật</li></ul><h2>9. Liên hệ</h2><p>Để thực hiện các quyền trên hoặc đặt câu hỏi về dữ liệu cá nhân, vui lòng liên hệ {{brand}}:</p><ul><li>Hotline: {{hotline}}</li><li>Email: {{email}}</li><li>Địa chỉ: {{address}}</li></ul><h2>10. Thay đổi chính sách</h2><p>Chính sách có thể được cập nhật để phù hợp với pháp luật và hoạt động thực tế. Phiên bản mới nhất luôn được công bố tại trang này.</p>"
+}
